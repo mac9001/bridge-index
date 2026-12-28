@@ -1,0 +1,8 @@
+id,name,sort_order,description
+suspension,Suspension,1,"Long-span structures whose deck hangs from vertical suspender cables draped between continuous catenary main cables anchored at both banks and draped over tall towers."
+cable-stayed,Cable-Stayed,2,"Structures in which taut diagonal cables link the deck directly to one or more towers, balancing dead and live loads through compression in the deck and pylons."
+arch,Arch,3,"Curved load-bearing spans in steel, concrete, stone, or iron that transfer vertical loads outward as thrust into rigid canyon walls, abutments, or tied girders."
+cantilever-truss,Cantilever & Truss,4,"Triangulated steel girder systems using balanced arms projecting from piers—often linked by a central suspended span—to carry heavy rail and highway loads."
+beam-viaduct,Beam & Viaduct,5,"Multi-span pier-supported box-girder, concrete-deck, or causeway structures engineered to cross wide shallow bays, deltas, floodplains, and coastal corridors at low cost per meter."
+movable,Movable,6,"Bascule, swing, vertical-lift, transporter, and tilting bridges that raise, pivot, roll, or translate their decks or gondolas to keep busy navigable channels open."
+aqueduct-masonry,Aqueduct & Masonry,7,"Historic cut-stone, brick, and multi-tier masonry bridges and water-carrying aqueducts built on semicircular or segmental compression arches without tensile steel."

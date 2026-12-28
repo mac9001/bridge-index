@@ -1,0 +1,6 @@
+id,name,sort_order,description
+steel,Structural Steel,1,"High-tensile rolled plates, orthotropic box girders, helical wire cables, and welded trusses that dominate modern long-span highway and rail bridges."
+reinforced-concrete,Reinforced & Prestressed Concrete,2,"Post-tensioned box girders, slip-formed pylon towers, and cast-in-place or precast segmental arches prized for durability, stiffness, and coastal corrosion resistance."
+stone-masonry,Stone & Brick Masonry,3,"Dressed limestone, granite, ashlar, sandstone, and kiln-fired brick placed in compression arches and piers, many still standing after more than a thousand years."
+cast-iron,Cast & Wrought Iron,4,"Early industrial metallurgy bridging the transition from masonry to steel—encompassing cast-iron compression arches and forged wrought-iron suspension chains and lattices."
+timber-composite,Timber & Composite,5,"Traditional wooden arch and covered truss carpentry, as well as hybrid pedestrian suspension spans pairing steel wire ropes with timber decking or light open-mesh walkways."
