@@ -1,0 +1,42 @@
+id,name,iso2,region_id
+ar,Argentina,AR,latin-america-oceania
+au,Australia,AU,latin-america-oceania
+ba,Bosnia and Herzegovina,BA,europe
+bd,Bangladesh,BD,south-southeast-asia
+br,Brazil,BR,latin-america-oceania
+ca,Canada,CA,north-america
+ch,Switzerland,CH,europe
+cn,China,CN,east-asia
+cz,Czechia,CZ,europe
+de,Germany,DE,europe
+dk,Denmark,DK,europe
+es,Spain,ES,europe
+fr,France,FR,europe
+gb,United Kingdom,GB,europe
+ge,Georgia,GE,middle-east-africa
+gr,Greece,GR,europe
+hu,Hungary,HU,europe
+ie,Ireland,IE,europe
+in,India,IN,south-southeast-asia
+ir,Iran,IR,middle-east-africa
+it,Italy,IT,europe
+jp,Japan,JP,east-asia
+kr,South Korea,KR,east-asia
+mx,Mexico,MX,north-america
+my,Malaysia,MY,south-southeast-asia
+mz,Mozambique,MZ,middle-east-africa
+ng,Nigeria,NG,middle-east-africa
+nl,Netherlands,NL,europe
+no,Norway,NO,europe
+nz,New Zealand,NZ,latin-america-oceania
+pa,Panama,PA,latin-america-oceania
+pt,Portugal,PT,europe
+ru,Russia,RU,east-asia
+se,Sweden,SE,europe
+sg,Singapore,SG,south-southeast-asia
+th,Thailand,TH,south-southeast-asia
+tr,Turkey,TR,middle-east-africa
+us,United States,US,north-america
+za,South Africa,ZA,middle-east-africa
+zm,Zambia,ZM,middle-east-africa
+ae,United Arab Emirates,AE,middle-east-africa
