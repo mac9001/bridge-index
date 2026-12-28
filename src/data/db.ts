@@ -21,11 +21,11 @@ export const countriesMap = new Map<string, Country>(dataset.countries.map((c) =
 export const bridgesMap = new Map<string, Bridge>(dataset.bridges.map((b) => [b.id, b]));
 
 export const LANDMARK_SITE_URL = (
-  import.meta.env.VITE_LANDMARK_SITE_URL ?? 'https://landmark-index.mac9001.workers.dev'
+  import.meta.env.VITE_LANDMARK_SITE_URL ?? 'https://landmarkindex.mainindex.fun'
 ).replace(/\/$/, '');
 
 export const MOUNTAIN_SITE_URL = (
-  import.meta.env.VITE_MOUNTAIN_SITE_URL ?? 'https://mountain-index.mac9001.workers.dev'
+  import.meta.env.VITE_MOUNTAIN_SITE_URL ?? 'https://mountainindex.mainindex.fun'
 ).replace(/\/$/, '');
 
 export const WATERFALL_SITE_URL = (
